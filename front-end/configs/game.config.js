@@ -1,0 +1,7 @@
+export const LOAI_GAME = {
+  KENO1P: "keno1p",
+  KENO3P: "keno3p",
+  KENO5P: "keno5p",
+
+  XOCDIA1P: "xocdia1p",
+};

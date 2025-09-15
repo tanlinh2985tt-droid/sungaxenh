@@ -1,0 +1,4 @@
+{
+    "augment.nextEdit.enableGlobalBackgroundSuggestions": true,
+    "vscode-edge-devtools.browserFlavor": "Dev"
+}
